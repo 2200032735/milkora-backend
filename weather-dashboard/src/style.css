@@ -1,0 +1,109 @@
+/* Global Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  min-height: 100vh;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Headings */
+
+h1 {
+  font-size: 58px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+h2,
+h3,
+h4 {
+  color: #222;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Buttons */
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* Inputs */
+
+input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.3);
+}
+
+/* Weather Cards */
+
+.card,
+.forecast-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 40px;
+  }
+
+}
+.dark{
+    background:#0f172a;
+    color:white;
+}
+
+.dark .card,
+.dark .forecast-card{
+    background:#1e293b;
+    color:white;
+}
+
+.dark input{
+    background:#334155;
+    color:white;
+}
+
+.dark p,
+.dark h1,
+.dark h2,
+.dark h3{
+    color:white;
+}
