@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Rare Gold Coin",
+    "category": "Coins",
+    "condition": "Mint",
+    "price": 2500,
+    "seller": "Rahul",
+    "location": "Hyderabad",
+    "image": "https://picsum.photos/300?random=1"
+  },
+  {
+    "id": 2,
+    "title": "Vintage Stamp",
+    "category": "Stamps",
+    "condition": "Good",
+    "price": 800,
+    "seller": "Kiran",
+    "location": "Delhi",
+    "image": "https://picsum.photos/300?random=2"
+  },
+  {
+    "id": 3,
+    "title": "Ancient Currency",
+    "category": "Coins",
+    "condition": "Fair",
+    "price": 1500,
+    "seller": "Anil",
+    "location": "Mumbai",
+    "image": "https://picsum.photos/300?random=3"
+  },
+  {
+    "id": 4,
+    "title": "Old Postal Stamp",
+    "category": "Stamps",
+    "condition": "Mint",
+    "price": 2200,
+    "seller": "Ramesh",
+    "location": "Chennai",
+    "image": "https://picsum.photos/300?random=4"
+  },
+  {
+    "id": 5,
+    "title": "Rare Mineral Stone",
+    "category": "Minerals",
+    "condition": "Good",
+    "price": 3000,
+    "seller": "Priya",
+    "location": "Bangalore",
+    "image": "https://picsum.photos/300?random=5"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "user": "Rahul",
+    "category": "Coins",
+    "caption": "Just added this rare coin to my collection!",
+    "likes": 20,
+    "comments": 5,
+    "image": "https://picsum.photos/400?random=11"
+  },
+  {
+    "id": 2,
+    "user": "Priya",
+    "category": "Minerals",
+    "caption": "My favorite crystal collection.",
+    "likes": 15,
+    "comments": 3,
+    "image": "https://picsum.photos/400?random=12"
+  },
+  {
+    "id": 3,
+    "user": "Kiran",
+    "category": "Stamps",
+    "caption": "Vintage stamps from 1960.",
+    "likes": 12,
+    "comments": 2,
+    "image": "https://picsum.photos/400?random=13"
+  }
+]
